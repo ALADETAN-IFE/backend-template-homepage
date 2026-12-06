@@ -49,10 +49,12 @@ export default function DocsSection({ scrollToSection }: DocsSectionProps) {
             <div id="docs-install" className="glass rounded-2xl p-6 md:p-8 space-y-4 shadow-lg shadow-black/15">
               <h3 className="text-xl font-bold tracking-tight">Install</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Initialize your codebase directly with <code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">npx</code>. No global installation required.
+                Initialize your codebase directly with <code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">npx</code>, <code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">pnpm dlx</code>, <code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">bunx</code>, or global aliases (<code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">backend-template</code> / <code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">ifecodes-template</code>). Supports scoped names (<code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">@scope/pkg</code>) and current-directory (<code className="text-accent bg-accent/5 px-1.5 py-0.5 rounded font-mono text-xs">.</code>) scaffolding.
               </p>
-              <div className="bg-black/40 border border-white/5 rounded-xl p-4 font-mono text-sm text-accent overflow-x-auto">
-                npx @ifecodes/backend-template@latest my-project
+              <div className="bg-black/40 border border-white/5 rounded-xl p-4 font-mono text-sm text-accent space-y-1.5 overflow-x-auto">
+                <p>npx @ifecodes/backend-template@latest my-project</p>
+                <p className="text-foreground/50">pnpm dlx @ifecodes/backend-template@latest my-project</p>
+                <p className="text-foreground/50">bunx @ifecodes/backend-template@latest my-project</p>
               </div>
             </div>
 
@@ -107,7 +109,7 @@ export default function DocsSection({ scrollToSection }: DocsSectionProps) {
               <ul className="space-y-3.5 text-sm text-muted-foreground leading-relaxed">
                 <li className="flex items-start gap-2.5">
                   <span className="text-accent mt-0.5">•</span>
-                  <span>Supports all major environments: <strong>macOS, Linux, and Windows</strong>.</span>
+                  <span>Supports all major environments: <strong>macOS, Linux, and Windows</strong>, and package managers: <strong>npm, pnpm, yarn, and bun</strong>.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="text-accent mt-0.5">•</span>

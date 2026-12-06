@@ -30,10 +30,15 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 
       <div className="max-w-4xl mx-auto text-center relative z-10 space-y-10">
         {/* Pill Badge */}
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-accent/20 bg-accent/5 backdrop-blur text-xs font-semibold text-accent animate-fade-in tracking-wide shadow-[0_0_15px_rgba(0,217,255,0.05)]">
+        <a
+          href="https://github.com/ALADETAN-IFE/backend-template/releases"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-accent/20 bg-accent/5 backdrop-blur text-xs font-semibold text-accent animate-fade-in tracking-wide shadow-[0_0_15px_rgba(0,217,255,0.05)] hover:border-accent/40 transition-colors"
+        >
           <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse" />
-          Open Source CLI Tool
-        </div>
+          v1.6.0 · Open Source CLI Tool
+        </a>
 
         {/* Heading */}
         <div className="space-y-6 animate-fade-in-up">

@@ -14,8 +14,12 @@ const prompts = [
     desc: "Description, author, keywords → auto-configured in package.json & README.",
   },
   {
-    title: "Project Scope",
-    desc: "Team or Individual. Team projects generate CI/CD workflows, PR templates, and CONTRIBUTING.md. Individual keeps it minimal.",
+    title: "Project Scope & CI/CD",
+    desc: "Team or Individual. Team projects configure deployment target, trigger, and environments to generate ci_cd.yml, dependabot.yml, PR templates, and CONTRIBUTING.md.",
+  },
+  {
+    title: "Package Manager",
+    desc: "Auto-detected or chosen interactively: npm, pnpm (with pnpm-workspace.yaml), yarn, or bun.",
   },
   {
     title: "Architecture",
@@ -56,6 +60,8 @@ const matrixItems = [
   { k: "PM2", v: "Multi-process PM2 config setups" },
   { k: "Zod ON", v: "Automatic request schemas & validate middlewares" },
   { k: "Zod OFF", v: "Traditional manual route handler validation" },
+  { k: "npm / yarn / bun", v: "Per-service and shared dependency management" },
+  { k: "pnpm", v: "Workspace-aware setup with pnpm-workspace.yaml" },
 ];
 
 export default function WorkflowSection() {
@@ -132,7 +138,8 @@ export default function WorkflowSection() {
                   <ul className="space-y-1.5 text-xs text-muted-foreground">
                     <li>• API Gateway + Health service included automatically</li>
                     <li>• Docker containers or PM2 process definitions</li>
-                    <li>• Shared configuration and common utils modules</li>
+                    <li>• Shared configuration, utils, and <code className="text-foreground/80 font-mono">shared/package.json</code></li>
+                    <li>• Changed-service CI matrix &amp; optional <code className="text-foreground/80 font-mono">pnpm-workspace.yaml</code></li>
                   </ul>
                 </div>
               </div>

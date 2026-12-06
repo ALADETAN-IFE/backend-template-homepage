@@ -27,7 +27,8 @@ export default function ExamplesSection() {
 │   └── health-service/  # Endpoint status checks (Port 4001)
 ├── shared/
 │   ├── config/          # Common env variable mappings
-│   └── utils/           # Shared logger & error middleware
+│   ├── utils/           # Shared logger & error middleware
+│   └── package.json     # Shared runtime dependencies (dotenv)
 ├── package.json         # Workspace scripts
 ├── README.md
 └── .env.example`}
@@ -38,6 +39,7 @@ export default function ExamplesSection() {
                 <li>Docker mode appends <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">docker-compose.yml</code> and service Dockerfiles.</li>
                 <li>PM2 mode configures a top-level <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">pm2.config.js</code> file instead of containers.</li>
                 <li>If Auth is enabled, a dedicated <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">auth-service/</code> (Port 4002) is scaffolded.</li>
+                <li>Using <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">pnpm</code> generates <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">pnpm-workspace.yaml</code>; Team scope adds <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">.github/workflows/ci_cd.yml</code> and <code className="text-foreground font-mono bg-white/5 px-1 py-0.5 rounded text-[10px]">.github/dependabot.yml</code>.</li>
               </ul>
             </div>
           </div>

@@ -37,6 +37,18 @@ const faqs = [
     q: "What middleware/features can I configure during setup?",
     a: "You can multiselect common middleware libraries: CORS (Cross-Origin Resource Sharing), Helmet (HTTP security headers), Rate Limiter (API rate limits), and Morgan (request logging). Skipped options are fully omitted from code and configuration.",
   },
+  {
+    q: "Which package managers are supported?",
+    a: "The CLI supports npm, pnpm, yarn, and bun, auto-detecting your preferred manager. In microservice mode with pnpm, it also generates a pnpm-workspace.yaml covering services/* and shared.",
+  },
+  {
+    q: "How does the generated CI/CD workflow handle microservices?",
+    a: "When Team scope is selected, the generated .github/workflows/ci_cd.yml detects which services changed on each push or PR (falling back to all services when shared/ or root config files change) and builds only the affected services in parallel, alongside Dependabot config generation.",
+  },
+  {
+    q: "Does Swagger UI work behind a reverse proxy?",
+    a: "Yes. Generated Express apps enable trust proxy and resolve the Swagger UI base URL dynamically so /api-docs works cleanly behind reverse proxies and API gateways.",
+  },
 ];
 
 export default function FAQSection() {
