@@ -33,6 +33,7 @@ export default function RootLayout({
     <html lang="en" className={`dark ${geist.variable} ${geistMono.variable}`}>
       <head>
         <link rel="preload" href={iconUrl} as="image" />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1681271248297811" crossOrigin="anonymous"></script>
       </head>
       <body className={`font-sans antialiased bg-background text-foreground`}>
         {children}
