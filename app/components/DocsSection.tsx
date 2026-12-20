@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 interface DocsSectionProps {
   scrollToSection: (id: string) => void;
@@ -82,24 +83,20 @@ export default function DocsSection({ scrollToSection }: DocsSectionProps) {
                 Read the comprehensive documentation containing detailed descriptions of interactive prompts, generated project structure, database wiring guides, and environment setups.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                <a
-                  href="https://www.npmjs.com/package/@ifecodes/backend-template?activeTab=readme"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  href="/docs"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 bg-accent text-[#09090b] font-semibold rounded-xl hover:bg-cyan-300 transition-all duration-200 active:scale-95 text-sm"
                 >
-                  Read README
+                  Open Full Docs
                   <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                </a>
-                <a
-                  href="https://www.npmjs.com/package/@ifecodes/backend-template"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                </Link>
+                <Link
+                  href="/builder"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 glass font-semibold rounded-xl hover:border-accent/30 transition-all duration-200 active:scale-95 text-sm"
                 >
-                  npm Package
+                  Blueprint Builder
                   <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                </a>
+                </Link>
               </div>
             </div>
 

@@ -34,7 +34,7 @@ export default function WhySection() {
             <div
               key={i}
               data-scroll
-              className="glass opacity-0 rounded-2xl p-8 border border-border/50 hover:border-accent/30 transition-all duration-300 flex flex-col items-center text-center"
+              className="glass rounded-2xl p-8 border border-border/50 hover:border-accent/30 transition-all duration-300 flex flex-col items-center text-center"
             >
               <div className="w-16 h-16 rounded-2xl bg-accent/10 flex items-center justify-center text-3xl mb-6">
                 {item.icon}
