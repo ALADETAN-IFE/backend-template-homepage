@@ -2,14 +2,7 @@ import React from "react";
 import Link from "next/link";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
-
-const DOC_LINKS = [
-  { href: "/docs", label: "Quick Start & CLI" },
-  { href: "/docs/architecture", label: "Architecture" },
-  { href: "/docs/authentication", label: "JWT Authentication" },
-  { href: "/docs/validation-and-security", label: "Validation & Security" },
-  { href: "/docs/deployment", label: "Docker, PM2 & CI/CD" },
-];
+import DocsSidebarNav from "./DocsSidebarNav";
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -24,17 +17,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
               <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
                 Documentation
               </p>
-              <nav aria-label="Documentation sections" className="flex flex-wrap lg:flex-col gap-1.5">
-                {DOC_LINKS.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="px-3 py-2 rounded-lg text-sm text-muted-foreground hover:text-accent hover:bg-accent/5 transition"
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </nav>
+              <DocsSidebarNav />
             </div>
 
             <div className="rounded-2xl p-5 bg-gradient-to-br from-accent/[0.08] to-blue-500/[0.04] border border-accent/20 space-y-3">
