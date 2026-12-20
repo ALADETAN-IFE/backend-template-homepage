@@ -417,6 +417,43 @@ export default function BlueprintBuilder() {
           <div className="bg-black/50 border border-white/10 rounded-xl p-4 font-mono text-xs sm:text-sm text-accent overflow-x-auto">
             {cliCommand}
           </div>
+          <div className="pt-2 space-y-2">
+            <p className="text-xs text-muted-foreground">
+              Only the project name and architecture (<code className="text-accent font-mono">mono</code>/<code className="text-accent font-mono">micro</code>) are passed as CLI arguments. Select these options when prompted in your terminal:
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs">
+              <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                Language: <strong className="text-foreground">{language === "ts" ? "TypeScript" : "JavaScript"}</strong>
+              </span>
+              <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                Scope: <strong className="text-foreground">{scope === "team" ? "Team" : "Individual"}</strong>
+              </span>
+              {arch === "microservices" && (
+                <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                  Mode: <strong className="text-foreground">{deployMode === "docker" ? "Docker" : "PM2"}</strong>
+                </span>
+              )}
+              <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                Auth: <strong className="text-foreground">{auth ? `JWT (${hasher})` : "Off"}</strong>
+              </span>
+              <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                Zod: <strong className="text-foreground">{zod ? "On" : "Off"}</strong>
+              </span>
+              <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10">
+                Middleware:{" "}
+                <strong className="text-foreground">
+                  {[
+                    middleware.cors && "CORS",
+                    middleware.helmet && "Helmet",
+                    middleware.rateLimit && "Rate Limit",
+                    middleware.morgan && "Morgan",
+                  ]
+                    .filter(Boolean)
+                    .join(", ") || "None"}
+                </strong>
+              </span>
+            </div>
+          </div>
         </div>
 
         {/* File & Code Preview Tabs */}
